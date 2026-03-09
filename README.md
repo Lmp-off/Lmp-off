@@ -1,1 +1,1 @@
-![шар](ui/v1/demo.gif)
+![шар](demo.gif)
